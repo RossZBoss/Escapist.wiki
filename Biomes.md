@@ -8,24 +8,24 @@ Suggested biomes are:
 
 **1. Forest**
 
-Models naming: **fst_*.fbx** s
+Models naming: **fst_*.fbx** 
 
 **2. Dark Forest** _(Halloween theme?)_
   
-Models naming: **dfst_*.fbx** s
+Models naming: **dfst_*.fbx** 
   
 **3. Ice Plains**
     
-Models naming: **ice_*.fbx** s
+Models naming: **ice_*.fbx** 
 
 **4. Mesa**
    
-Models naming: **mesa_*.fbx** s
+Models naming: **mesa_*.fbx** 
 
 **5. Desert**
 
-Models naming: **dsrt_*.fbx** s
+Models naming: **dsrt_*.fbx** 
 
 **6. Space**
 
-Models naming: **spc_*.fbx** s
+Models naming: **spc_*.fbx** 
